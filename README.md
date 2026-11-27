@@ -91,7 +91,7 @@ Tenho projetos em produção que vão da API ao front-end, com autenticação JW
 <div align="center">
   <img src="cisco-badge.png.png" width="150" alt="Cisco Introduction to Cybersecurity" />
   <a href="https://www.credly.com/badges/c326d4cf-b89a-48a9-8186-a26605d6c7d3" target="_blank">
-    <img src="https://images.credly.com/images/978f88dc-c247-4093-9d39-6efac3651297/linkedin_thumb_image.png" width="150" alt="Cisco Network Technician Career Path" />
+    <img src="https://images.credly.com/size/340x340/images/978f88dc-c247-4093-9d39-6efac3651297/image.png" width="150" alt="Cisco Network Technician Career Path" />
   </a>
 </div>
 
